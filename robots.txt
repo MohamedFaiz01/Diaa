@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/img/logo.png
+
+# لا توجد صفحات إدارية أو لوحة تحكم على هذا الموقع
