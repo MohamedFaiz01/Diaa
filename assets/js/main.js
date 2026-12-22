@@ -15,7 +15,6 @@
     { id: "bakhour", name: "بخور وعطور",      icon: "🪔", count: 48 },
     { id: "care",    name: "دلكة وعناية",     icon: "🫙", count: 26 },
     { id: "spices",  name: "بهارات وتوابل",   icon: "🌶️", count: 54 },
-    { id: "drinks",  name: "مشروبات سودانية", icon: "🍵", count: 31 },
     { id: "oils",    name: "زيوت وعسل",       icon: "🍯", count: 22 },
     { id: "henna",   name: "حناء وأعشاب",     icon: "🌿", count: 19 },
     { id: "gifts",   name: "هدايا وأطقم",     icon: "🎁", count: 14 }
@@ -24,41 +23,36 @@
   /* ---------- المنتجات ---------- */
   const PRODUCTS = [
     // بخور وعطور
-    { id: 1,  name: "بخور صندل فاخر",        cat: "bakhour", icon: "🪵", price: 85,  old: 105, unit: "١٠٠ جم", tag: "الأكثر طلباً" },
-    { id: 2,  name: "عود كمبودي",            cat: "bakhour", icon: "🌳", price: 220, old: null, unit: "٥٠ جم",  tag: "فاخر" },
-    { id: 3,  name: "لبان دكر",              cat: "bakhour", icon: "🪨", price: 25,  old: null, unit: "٢٥٠ جم", tag: null },
+    { id: 1,  name: "بخور كرات صندل",        cat: "bakhour", icon: "🪵", price: 85,  old: 105, unit: "١٠٠ جم", tag: "الأكثر طلباً" },
+    { id: 2,  name: "بخور عنفر",            cat: "bakhour", icon: "🌳", price: 220, old: null, unit: "٥٠ جم",  tag: "فاخر" },
+    { id: 3,  name: "بخور صندل",              cat: "bakhour", icon: "🪨", price: 25,  old: null, unit: "٢٥٠ جم", tag: null },
     { id: 4,  name: "مسك أبيض",              cat: "bakhour", icon: "⚪", price: 45,  old: null, unit: "٥٠ جم",  tag: null },
-    { id: 5,  name: "عنبر خام",              cat: "bakhour", icon: "🟤", price: 130, old: 155, unit: "٢٥ جم",  tag: "خصم" },
-    { id: 6,  name: "خلطة بخور الثريا",      cat: "bakhour", icon: "✨", price: 95,  old: null, unit: "١٠٠ جم", tag: "توقيعنا" },
-    { id: 7,  name: "بخور عود معطر",         cat: "bakhour", icon: "🕯️", price: 60,  old: null, unit: "٧٥ جم",  tag: null },
+    { id: 5,  name: "بخور شاف",              cat: "bakhour", icon: "🟤", price: 130, old: 155, unit: "٢٥ جم",  tag: "خصم" },
+    { id: 6,  name: "بخور جبنه",      cat: "bakhour", icon: "✨", price: 95,  old: null, unit: "١٠٠ جم", tag: "توقيعنا" },
+    { id: 7,  name: "بخور تيمان",         cat: "bakhour", icon: "🕯️", price: 60,  old: null, unit: "٧٥ جم",  tag: null },
 
     // دلكة وعناية
     { id: 8,  name: "دلكة سودانية أصلية",    cat: "care",    icon: "🫙", price: 35,  old: 45,   unit: "٢٥٠ جم", tag: "خصم" },
     { id: 9,  name: "صابون دلكة",            cat: "care",    icon: "🧼", price: 18,  old: null, unit: "قطعة",   tag: null },
     { id: 10, name: "شمرة العروس",           cat: "care",    icon: "🌸", price: 55,  old: null, unit: "٥٠٠ جم", tag: null },
     { id: 11, name: "زيت السمسم للدلكة",     cat: "care",    icon: "🧴", price: 40,  old: null, unit: "٥٠٠ مل", tag: null },
-    { id: 12, name: "خلطة خميرة العناية",    cat: "care",    icon: "🥣", price: 30,  old: null, unit: "٢٥٠ جم", tag: null },
+    { id: 12, name: "خلطة سكرب سودانيه",    cat: "care",    icon: "🥣", price: 30,  old: null, unit: "٢٥٠ جم", tag: null },
 
     // بهارات وتوابل
     { id: 13, name: "شطة سودانية",           cat: "spices",  icon: "🌶️", price: 12,  old: null, unit: "٢٥٠ جم", tag: null },
-    { id: 14, name: "كبابة (فلفل أسود)",     cat: "spices",  icon: "⚫", price: 15,  old: null, unit: "٢٠٠ جم", tag: null },
+    { id: 14, name: " فلفل أسود",     cat: "spices",  icon: "⚫", price: 15,  old: null, unit: "٢٠٠ جم", tag: null },
     { id: 15, name: "قرفة عيدان",            cat: "spices",  icon: "🪵", price: 18,  old: 22,   unit: "٢٠٠ جم", tag: "خصم" },
     { id: 16, name: "كمون مطحون",            cat: "spices",  icon: "🥄", price: 10,  old: null, unit: "٢٠٠ جم", tag: null },
-    { id: 17, name: "حلبة مطحونة",           cat: "spices",  icon: "🌰", price: 9,   old: null, unit: "٢٥٠ جم", tag: null },
+    { id: 17, name: "حلبة",           cat: "spices",  icon: "🌰", price: 9,   old: null, unit: "٢٥٠ جم", tag: null },
     { id: 18, name: "بهارات الكبسة",         cat: "spices",  icon: "🧂", price: 16,  old: null, unit: "٢٠٠ جم", tag: null },
 
-    // مشروبات سودانية
-    { id: 19, name: "كركديه سوداني",         cat: "drinks",  icon: "🌺", price: 22,  old: 28,   unit: "٥٠٠ جم", tag: "الأكثر طلباً" },
-    { id: 20, name: "حلومر (تمر هندي)",      cat: "drinks",  icon: "🍹", price: 20,  old: null, unit: "٥٠٠ جم", tag: null },
-    { id: 21, name: "تبش (بامية مجففة)",     cat: "drinks",  icon: "🥬", price: 28,  old: null, unit: "٥٠٠ جم", tag: null },
-    { id: 22, name: "عرقسوس",                cat: "drinks",  icon: "🫚", price: 16,  old: null, unit: "٢٥٠ جم", tag: null },
-    { id: 23, name: "قرفة للمشروب",          cat: "drinks",  icon: "☕", price: 14,  old: null, unit: "٢٥٠ جم", tag: null },
+
 
     // زيوت وعسل
-    { id: 24, name: "زيت حبة البركة",        cat: "oils",    icon: "🫗", price: 38,  old: null, unit: "٢٥٠ مل", tag: null },
+    { id: 24, name: "زيت سمسم",        cat: "oils",    icon: "🫗", price: 38,  old: null, unit: "٢٥٠ مل", tag: null },
     { id: 25, name: "عسل سدر سوداني",        cat: "oils",    icon: "🍯", price: 120, old: 145, unit: "٥٠٠ جم", tag: "خصم" },
-    { id: 26, name: "عسل طلح",               cat: "oils",    icon: "🐝", price: 95,  old: null, unit: "٥٠٠ جم", tag: null },
-    { id: 27, name: "زيت النخيل الأحمر",     cat: "oils",    icon: "🧴", price: 30,  old: null, unit: "٥٠٠ مل", tag: null },
+    { id: 26, name: "عسل نحل",               cat: "oils",    icon: "🐝", price: 95,  old: null, unit: "٥٠٠ جم", tag: null },
+    { id: 27, name: "زيت فول",     cat: "oils",    icon: "🧴", price: 30,  old: null, unit: "٥٠٠ مل", tag: null },
 
     // حناء وأعشاب
     { id: 28, name: "حناء سودانية",          cat: "henna",   icon: "🌿", price: 20,  old: null, unit: "٢٥٠ جم", tag: null },
