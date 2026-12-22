@@ -34,7 +34,7 @@
     // دلكة وعناية
     { id: 8,  name: "دلكة سودانية أصلية",    cat: "care",    icon: "🫙", price: 35,  old: 45,   unit: "٢٥٠ جم", tag: "خصم" },
     { id: 9,  name: "صابون دلكة",            cat: "care",    icon: "🧼", price: 18,  old: null, unit: "قطعة",   tag: null },
-    { id: 10, name: "شمرة العروس",           cat: "care",    icon: "🌸", price: 55,  old: null, unit: "٥٠٠ جم", tag: null },
+    { id: 10, name: "دلكه محلب",           cat: "care",    icon: "🌸", price: 55,  old: null, unit: "٥٠٠ جم", tag: null },
     { id: 11, name: "زيت السمسم للدلكة",     cat: "care",    icon: "🧴", price: 40,  old: null, unit: "٥٠٠ مل", tag: null },
     { id: 12, name: "خلطة سكرب سودانيه",    cat: "care",    icon: "🥣", price: 30,  old: null, unit: "٢٥٠ جم", tag: null },
 
